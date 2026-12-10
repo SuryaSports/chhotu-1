@@ -146,17 +146,5 @@ src="https://www.facebook.com/tr?id=1158887816992907&ev=PageView&noscript=1"
     <p class="note">Opens in the Telegram app</p>
   </main>
 
-<script>
-  // Fire a Lead event when someone taps Join, then open Telegram.
-  document.getElementById('join').addEventListener('click', function (e) {
-    var url = this.href;
-    var go = function () { window.location.href = url; };
-    if (window.fbq) {
-      e.preventDefault();
-      fbq('track', 'Lead', { content_name: 'CHOTA BHAI Telegram' });
-      setTimeout(go, 300); // short delay so the event is sent before leaving
-    }
-  });
-</script>
 </body>
 </html>
